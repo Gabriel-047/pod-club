@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>POD CLUB — Pods descartáveis originais, entrega full com rastreio</title>
+<meta name="description" content="Pods descartáveis originais, lacrados e com garantia. Até 25.000 puffs, mais de 20 sabores, pagamento no Pix e entrega full: 2 dias úteis na capital, até 4 no interior." />
+<meta name="theme-color" content="#0a0518" />
+
+<meta property="og:title" content="POD CLUB — Pods descartáveis originais" />
+<meta property="og:description" content="Até 50.000 puffs, originais lacrados, Pix e entrega full com rastreio." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ========== PRELOADER ========== -->
+<div class="preloader" id="preloader">
+  <div class="preloader__inner">
+    <div class="preloader__logo">POD<span>CLUB</span></div>
+    <div class="preloader__bar"><i></i></div>
+  </div>
+</div>
+
+<!-- ========== AGE GATE ========== -->
+<div class="agegate" id="agegate" hidden>
+  <div class="agegate__card">
+    <div class="agegate__glow"></div>
+    <div class="agegate__badge">18+</div>
+    <h2>Você tem mais de 18 anos?</h2>
+    <p>Este site contém produtos com nicotina, destinados exclusivamente a maiores de 18 anos. Nicotina causa dependência.</p>
+    <div class="agegate__actions">
+      <button class="btn btn--primary" data-age="yes">Sim, tenho 18 anos ou mais</button>
+      <button class="btn btn--ghost" data-age="no">Não</button>
+    </div>
+  </div>
+</div>
+
+<!-- ========== CURSOR GLOW ========== -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ========== ANNOUNCE BAR ========== -->
+<div class="announce">
+  <div class="announce__track">
+    <span>🚚 Entrega full: capital em 2 dias · interior em 4</span><span>•</span>
+    <span>🎁 Frete grátis acima de R$ 150</span><span>•</span>
+    <span>🔥 5% OFF acima de R$ 200</span><span>•</span>
+    <span>🔒 100% originais e lacrados</span><span>•</span>
+    <span>🚚 Entrega full: capital em 2 dias · interior em 4</span><span>•</span>
+    <span>🎁 Frete grátis acima de R$ 150</span><span>•</span>
+    <span>🔥 5% OFF acima de R$ 200</span><span>•</span>
+    <span>🔒 100% originais e lacrados</span><span>•</span>
+  </div>
+</div>
+
+<!-- ========== HEADER ========== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo">
+      <span class="logo__dot"></span>
+      POD<span>CLUB</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#produtos">Produtos</a>
+      <a href="#vantagens">Por que nós</a>
+      <a href="#depoimentos">Avaliações</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="cart-btn" id="cartBtn" aria-label="Abrir carrinho">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L20.5 8H6.2"/><circle cx="10" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></svg>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="hero__bg">
+    <div class="sky"></div>
+    <div class="sun"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+    <div class="floor"></div>
+
+    <svg class="palm palm--left" viewBox="0 0 200 320" aria-hidden="true">
+      <path d="M96 320c2-70 4-128 10-176-10 20-18 44-22 68-2-34 4-62 16-86-18 12-32 30-42 52 0-30 14-56 38-74-22-2-42 6-60 22 8-28 30-48 60-56-20-12-42-14-64-6 22-20 50-26 78-18-10-12-24-20-40-24 26-6 50 2 68 20 4-14 2-28-4-40 18 10 28 26 30 46 10-10 24-16 38-18-10 14-14 30-12 46 14-8 30-10 46-6-16 8-28 20-36 36 18-2 34 2 48 12-20 0-36 8-50 22 20 4 36 14 48 30-24-10-46-10-66 2 18 10 30 26 36 46-18-20-38-30-60-30 10 38 16 92 18 162z"/>
+    </svg>
+    <svg class="palm palm--right" viewBox="0 0 200 320" aria-hidden="true">
+      <path d="M96 320c2-70 4-128 10-176-10 20-18 44-22 68-2-34 4-62 16-86-18 12-32 30-42 52 0-30 14-56 38-74-22-2-42 6-60 22 8-28 30-48 60-56-20-12-42-14-64-6 22-20 50-26 78-18-10-12-24-20-40-24 26-6 50 2 68 20 4-14 2-28-4-40 18 10 28 26 30 46 10-10 24-16 38-18-10 14-14 30-12 46 14-8 30-10 46-6-16 8-28 20-36 36 18-2 34 2 48 12-20 0-36 8-50 22 20 4 36 14 48 30-24-10-46-10-66 2 18 10 30 26 36 46-18-20-38-30-60-30 10 38 16 92 18 162z"/>
+    </svg>
+
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+  </div>
+
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <div class="pill reveal">
+        <span class="pill__live"></span>
+        <span id="liveViewers">37</span> pessoas vendo agora
+      </div>
+
+      <h1 class="hero__title reveal">
+        O sabor que você quer,
+        <span class="grad-text">na sua porta.</span>
+      </h1>
+
+      <p class="hero__sub reveal">
+        Pods descartáveis <strong>originais e lacrados</strong>, de 5.500 a 50.000 puffs.
+        Escolhe o sabor, paga no Pix e recebe com <strong>entrega full</strong>: 2 dias úteis na capital, até 4 no interior.
+      </p>
+
+      <div class="hero__cta reveal">
+        <a href="#produtos" class="btn btn--primary btn--lg">
+          Ver sabores disponíveis
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#vantagens" class="btn btn--ghost btn--lg">Como funciona</a>
+      </div>
+
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <b class="counter" data-to="2400" data-suffix="+">0</b>
+          <span>pedidos entregues</span>
+        </div>
+        <div class="stat">
+          <b class="counter" data-to="10" data-suffix="">0</b>
+          <span>sabores no estoque</span>
+        </div>
+        <div class="stat">
+          <b class="counter" data-to="49" data-decimals="1" data-suffix="★">0</b>
+          <span>média de avaliação</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="device" id="heroDevice">
+        <div class="device__halo"></div>
+        <div class="device__body">
+          <div class="device__screen">
+            <span class="device__puffs">50K</span>
+            <span class="device__label">PUFFS</span>
+          </div>
+          <div class="device__shine"></div>
+        </div>
+        <div class="device__smoke"></div>
+
+        <div class="float-card float-card--a">
+          <b>Pix aprovado</b>
+          <span>confirmação na hora</span>
+        </div>
+        <div class="float-card float-card--b">
+          <b>Entrega full</b>
+          <span>2 dias na capital · 4 no interior</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#produtos" class="scroll-hint" aria-hidden="true"><i></i></a>
+</section>
+
+<!-- ========== MARQUEE SABORES ========== -->
+<section class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marqueeTrack"></div>
+</section>
+
+<!-- ========== ESCADA DE BENEFÍCIOS ========== -->
+<section class="perks">
+  <div class="container">
+    <div class="perks__box reveal">
+      <div class="perks__shine"></div>
+
+      <header class="perks__head">
+        <span class="eyebrow">Quanto mais leva, mais barato fica</span>
+        <h2>Monte seu combo e <span class="grad-text">economize</span></h2>
+      </header>
+
+      <div class="perks__grid">
+        <article class="perk">
+          <div class="perk__value">R$ 150</div>
+          <div class="perk__arrow">→</div>
+          <div class="perk__win">
+            <b>🚚 Frete grátis</b>
+            <span>entrega full sem custo nenhum</span>
+          </div>
+        </article>
+
+        <article class="perk perk--best">
+          <span class="perk__flag">melhor negócio</span>
+          <div class="perk__value">R$ 200</div>
+          <div class="perk__arrow">→</div>
+          <div class="perk__win">
+            <b>🔥 5% OFF + frete grátis</b>
+            <span>desconto aplicado direto no Pix</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="perks__note">
+        O desconto entra sozinho no carrinho — você vê o valor caindo antes de pagar.
+      </p>
+      <a href="#produtos" class="btn btn--primary btn--lg">Montar meu combo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRODUTOS ========== -->
+<section class="section" id="produtos">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="eyebrow">Catálogo</span>
+      <h2 class="section__title">Escolha o seu <span class="grad-text">sabor</span></h2>
+      <p class="section__sub">Todos os 10 sabores saem em <strong>6 modelos</strong> — de 5.500 a 50.000 puffs. Escolha o sabor, depois o modelo no próprio card.</p>
+    </header>
+
+    <div class="filters reveal" id="filters"></div>
+
+    <div class="products" id="products"></div>
+
+    <div class="products__empty" id="productsEmpty" hidden>
+      Nenhum sabor nesse filtro. <button class="link" data-filter-reset>Ver todos</button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== VANTAGENS ========== -->
+<section class="section section--alt" id="vantagens">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="eyebrow">Por que comprar aqui</span>
+      <h2 class="section__title">Sem enrolação, <span class="grad-text">sem risco</span></h2>
+    </header>
+
+    <div class="features">
+      <article class="feature reveal">
+        <div class="feature__icon">⚡</div>
+        <h3>Entrega full com rastreio</h3>
+        <p>Pagou, o pedido é separado e postado em até 1 dia útil. Você recebe o código de rastreio pra acompanhar do começo ao fim.</p>
+        <ul class="prazos">
+          <li><b>Capital</b><span>até 2 dias úteis</span></li>
+          <li><b>Interior / outros estados</b><span>até 4 dias úteis</span></li>
+        </ul>
+      </article>
+      <article class="feature reveal">
+        <div class="feature__icon">🛡️</div>
+        <h3>Original ou dinheiro de volta</h3>
+        <p>Trabalhamos só com lote lacrado e selo verificável. Chegou com defeito ou falhado? Trocamos sem discussão.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="feature__icon">💠</div>
+        <h3>Pix na hora</h3>
+        <p>QR Code gerado automático com o valor exato do seu pedido. Mandou o comprovante, já entra pra separação.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="feature__icon">💬</div>
+        <h3>Atendimento humano</h3>
+        <p>Nada de robô. Fala direto no WhatsApp, tira dúvida de sabor, puff e bateria antes de fechar.</p>
+      </article>
+    </div>
+
+    <div class="steps reveal">
+      <div class="step"><b>01</b><span>Monta seu pedido no carrinho</span></div>
+      <div class="step"><b>02</b><span>Paga no Pix (QR Code automático)</span></div>
+      <div class="step"><b>03</b><span>Manda o comprovante e recebe o rastreio</span></div>
+      <div class="step"><b>04</b><span>Recebe em casa, com rastreio</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DEPOIMENTOS ========== -->
+<section class="section" id="depoimentos">
+  <div class="container">
+    <header class="section__head reveal">
+      <span class="eyebrow">Avaliações reais</span>
+      <h2 class="section__title">Quem comprou, <span class="grad-text">voltou</span></h2>
+    </header>
+    <div class="reviews" id="reviews"></div>
+  </div>
+</section>
+
+<!-- ========== CTA FAIXA ========== -->
+<section class="cta-band reveal">
+  <div class="container cta-band__inner">
+    <div>
+      <h2>Bateu a vontade? A gente entrega.</h2>
+      <p>Estoque limitado por sabor — os mais pedidos somem rápido.</p>
+    </div>
+    <a href="#produtos" class="btn btn--primary btn--lg">Montar meu pedido</a>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section section--alt" id="faq">
+  <div class="container container--narrow">
+    <header class="section__head reveal">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2 class="section__title">Perguntas <span class="grad-text">rápidas</span></h2>
+    </header>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="logo"><span class="logo__dot"></span>POD<span>CLUB</span></a>
+      <p>Pods descartáveis originais, lacrados e com garantia de troca. Entrega full com rastreio: 2 dias úteis na capital, até 4 no interior. Atendimento todos os dias, das 10h às 22h.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Navegar</h4>
+      <a href="#produtos">Produtos</a>
+      <a href="#vantagens">Por que nós</a>
+      <a href="#faq">Dúvidas</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contato</h4>
+      <a id="footerWhats" href="#">WhatsApp</a>
+      <a id="footerInsta" href="#">Instagram</a>
+    </div>
+  </div>
+  <svg class="palm palm--foot palm--foot-l" viewBox="0 0 200 320" aria-hidden="true">
+    <path d="M96 320c2-70 4-128 10-176-10 20-18 44-22 68-2-34 4-62 16-86-18 12-32 30-42 52 0-30 14-56 38-74-22-2-42 6-60 22 8-28 30-48 60-56-20-12-42-14-64-6 22-20 50-26 78-18-10-12-24-20-40-24 26-6 50 2 68 20 4-14 2-28-4-40 18 10 28 26 30 46 10-10 24-16 38-18-10 14-14 30-12 46 14-8 30-10 46-6-16 8-28 20-36 36 18-2 34 2 48 12-20 0-36 8-50 22 20 4 36 14 48 30-24-10-46-10-66 2 18 10 30 26 36 46-18-20-38-30-60-30 10 38 16 92 18 162z"/>
+  </svg>
+  <svg class="palm palm--foot palm--foot-r" viewBox="0 0 200 320" aria-hidden="true">
+    <path d="M96 320c2-70 4-128 10-176-10 20-18 44-22 68-2-34 4-62 16-86-18 12-32 30-42 52 0-30 14-56 38-74-22-2-42 6-60 22 8-28 30-48 60-56-20-12-42-14-64-6 22-20 50-26 78-18-10-12-24-20-40-24 26-6 50 2 68 20 4-14 2-28-4-40 18 10 28 26 30 46 10-10 24-16 38-18-10 14-14 30-12 46 14-8 30-10 46-6-16 8-28 20-36 36 18-2 34 2 48 12-20 0-36 8-50 22 20 4 36 14 48 30-24-10-46-10-66 2 18 10 30 26 36 46-18-20-38-30-60-30 10 38 16 92 18 162z"/>
+  </svg>
+
+  <div class="container footer__legal">
+    <p><strong>Aviso:</strong> produto destinado a maiores de 18 anos. Nicotina causa dependência química. Não recomendado para gestantes, lactantes, menores de idade ou pessoas com problemas cardíacos/respiratórios. A comercialização de dispositivos eletrônicos para fumar é proibida no Brasil pela ANVISA (RDC 855/2024).</p>
+    <p class="footer__copy">© <span id="year"></span> POD CLUB. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- ========== BOTÃO WHATSAPP FLUTUANTE ========== -->
+<a class="whats-fab" id="whatsFab" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.4 1.9.8 2.6.9 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+</a>
+
+<!-- ========== BARRA MOBILE FIXA ========== -->
+<div class="mobile-bar" id="mobileBar">
+  <div class="mobile-bar__info">
+    <span id="mobileBarCount">0 itens</span>
+    <b id="mobileBarTotal">R$ 0,00</b>
+  </div>
+  <button class="btn btn--primary" id="mobileBarBtn">Finalizar pedido</button>
+</div>
+
+<!-- ========== CARRINHO ========== -->
+<div class="drawer-overlay" id="overlay"></div>
+
+<aside class="drawer" id="drawer" aria-label="Carrinho">
+  <header class="drawer__head">
+    <h3>Seu pedido</h3>
+    <button class="icon-btn" id="drawerClose" aria-label="Fechar">✕</button>
+  </header>
+
+  <div class="freeship" id="freeship">
+    <div class="freeship__text" id="freeshipText"></div>
+    <div class="freeship__bar">
+      <i id="freeshipBar"></i>
+      <span class="ladder__mark" id="ladderMark1"></span>
+      <span class="ladder__mark" id="ladderMark2"></span>
+    </div>
+  </div>
+
+  <div class="drawer__body" id="cartItems"></div>
+
+  <div class="drawer__empty" id="cartEmpty">
+    <div class="drawer__empty-icon">🛒</div>
+    <p>Seu carrinho tá vazio.</p>
+    <button class="btn btn--ghost" data-close-drawer>Escolher sabores</button>
+  </div>
+
+  <footer class="drawer__foot" id="drawerFoot">
+    <div class="regioes">
+      <span class="regioes__label">Entregar para</span>
+      <div class="regioes__grid" id="regioes"></div>
+    </div>
+    <div class="drawer__row"><span>Subtotal</span><b id="cartSubtotal">R$ 0,00</b></div>
+    <div class="drawer__row drawer__row--off" id="cartDiscountRow" hidden>
+      <span id="cartDiscountLabel">Desconto</span><b id="cartDiscount">− R$ 0,00</b>
+    </div>
+    <div class="drawer__row"><span>Entrega</span><b id="cartShipping">—</b></div>
+    <div class="drawer__prazo" id="cartPrazo"></div>
+    <div class="drawer__row drawer__row--total"><span>Total</span><b id="cartTotal">R$ 0,00</b></div>
+    <button class="btn btn--primary btn--block btn--lg" id="checkoutBtn">
+      Pagar com Pix
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="drawer__note">Você revisa tudo antes de pagar.</p>
+  </footer>
+</aside>
+
+<!-- ========== MODAL CHECKOUT PIX ========== -->
+<div class="modal" id="pixModal" hidden>
+  <div class="modal__card">
+    <button class="icon-btn modal__close" id="pixClose" aria-label="Fechar">✕</button>
+
+    <!-- Etapa 1: dados -->
+    <div class="modal__step" data-step="1">
+      <span class="eyebrow">Etapa 1 de 2</span>
+      <h3>Pra onde eu mando?</h3>
+      <form id="pixForm" class="form" novalidate>
+        <label class="field">
+          <span>Seu nome</span>
+          <input type="text" name="nome" required placeholder="Nome e sobrenome" autocomplete="name" />
+        </label>
+        <label class="field">
+          <span>WhatsApp</span>
+          <input type="tel" name="fone" required placeholder="(00) 00000-0000" autocomplete="tel" inputmode="tel" />
+        </label>
+        <label class="field">
+          <span>Endereço de entrega</span>
+          <input type="text" name="endereco" required placeholder="Rua, número, bairro" autocomplete="street-address" />
+        </label>
+        <label class="field">
+          <span>Complemento / referência <i>(opcional)</i></span>
+          <input type="text" name="complemento" placeholder="Apto, bloco, ponto de referência" />
+        </label>
+        <div class="form__error" id="formError" hidden></div>
+        <button type="submit" class="btn btn--primary btn--block btn--lg">Gerar Pix do meu pedido</button>
+      </form>
+    </div>
+
+    <!-- Etapa 2: pix -->
+    <div class="modal__step" data-step="2" hidden>
+      <span class="eyebrow">Etapa 2 de 2</span>
+      <h3>Pague <span class="grad-text" id="pixAmount">R$ 0,00</span> no Pix</h3>
+
+      <div class="pix">
+        <div class="pix__qr"><div id="pixQr"></div><div class="pix__qr-fallback" id="pixQrFallback" hidden>Use o código copia e cola abaixo 👇</div></div>
+        <div class="pix__side">
+          <div class="pix__who">
+            <span>Recebedor</span>
+            <b id="pixReceiver">—</b>
+            <span>Chave: <b id="pixKey">—</b></span>
+          </div>
+          <label class="field">
+            <span>Pix copia e cola</span>
+            <textarea id="pixPayload" readonly rows="4"></textarea>
+          </label>
+          <button class="btn btn--primary btn--block" id="pixCopy">Copiar código Pix</button>
+        </div>
+      </div>
+
+      <div class="pix__after">
+        <p><b>Último passo:</b> manda o comprovante no WhatsApp que eu já separo e posto seu pedido.</p>
+        <a class="btn btn--whats btn--block btn--lg" id="pixWhats" href="#" target="_blank" rel="noopener">
+          Enviar pedido + comprovante no WhatsApp
+        </a>
+        <button class="link" id="pixBack">← voltar e editar dados</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== TOAST ========== -->
+<div class="toast" id="toast" hidden><span id="toastText"></span></div>
+
+<script src="vendor/qrcode.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

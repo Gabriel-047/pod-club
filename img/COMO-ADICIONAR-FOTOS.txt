@@ -1,0 +1,79 @@
+FOTOS POR MODELO
+================
+
+O corpo do aparelho muda de modelo pra modelo (o V250 tem display
+BOOST/ECO, o V400 é outro formato etc). Por isso o site aceita uma
+foto diferente para cada combinação sabor + modelo.
+
+COMO FUNCIONA
+-------------
+Para cada modelo existe uma pasta:
+
+  img/v55/    img/v80/    img/v155/
+  img/v250/   img/v400/   img/v500/
+
+Dentro de cada uma, coloque um arquivo por sabor, com EXATAMENTE
+estes nomes (o mesmo id usado no app.js):
+
+  banana-cherry.webp
+  banana-ice.webp
+  blueberry-lemon.webp
+  grape-ice.webp
+  grapefruit-mint.webp
+  green-apple.webp
+  icy-mint.webp
+  passion-fruit-kiwi.webp
+  strawberry-kiwi.webp
+  watermelon-ice.webp
+
+Exemplo: a foto do Watermelon Ice no V500 vai em
+  img/v500/watermelon-ice.webp
+
+DEPOIS DE COLOCAR AS FOTOS
+--------------------------
+No app.js, mude:
+
+  fotosPorModelo: false   ->   fotosPorModelo: true
+
+Pronto. Ao clicar no chip V500 no card, a foto troca sozinha.
+
+NÃO PRECISA TER TODAS DE UMA VEZ
+--------------------------------
+Se faltar alguma, o site usa a foto geral daquele sabor (as 10 que
+estão na pasta img/). Se nem essa existir, desenha um pod na cor do
+sabor. Nada quebra. Pode ir preenchendo aos poucos.
+
+FORMATO
+-------
+Quadrada, pod centralizado, fundo escuro, até ~200 KB.
+.jpg e .png também funcionam, mas aí mude a linha
+  const FOTO_EXT = '.webp';
+no app.js para a extensão que você usar (todas precisam ser iguais).
+
+
+FORMATO DO APARELHO (pasta img/modelos/)
+========================================
+Aqui fica UMA foto por modelo, mostrando o formato do aparelho:
+
+  img/modelos/v55.webp    OK
+  img/modelos/v80.webp    OK
+  img/modelos/v155.webp   OK
+  img/modelos/v500.webp   OK
+  img/modelos/v250.webp   FALTA
+  img/modelos/v400.webp   FALTA
+
+São recortes com fundo transparente. Quando falta a do modelo, a
+miniatura simplesmente não aparece naquele card — nada quebra.
+
+Como o site usa essas fotos depende de CONFIG.formatoPorModelo:
+
+  'inset'     -> foto do sabor grande + miniatura do aparelho no canto
+                 (padrão: o cliente vê o sabor E o formato)
+  'principal' -> o aparelho vira a foto principal do card
+                 (formato certo, mas sem as frutas do sabor)
+  'off'       -> não mostra o formato
+
+Atenção no modo 'principal': as fotos de aparelho têm o nome de um
+sabor impresso no corpo (a do V155 diz "Strawberry Kiwi"). Isso só
+deixa de ser um problema quando existirem as fotos sabor+modelo nas
+pastas img/v55/, img/v80/ etc.

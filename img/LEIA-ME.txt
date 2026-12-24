@@ -1,0 +1,14 @@
+FOTOS DOS SABORES
+=================
+
+Os 10 arquivos .webp desta pasta são as fotos dos sabores, já otimizadas
+(900x900, ~70 KB cada). Cada sabor do app.js aponta para o seu arquivo
+pelo campo "img".
+
+Para trocar uma foto: salve com o mesmo nome e pronto.
+Para um sabor novo: salve a foto aqui e aponte o campo "img" do sabor
+para ela no app.js.
+
+Formato ideal: quadrada, pod centralizado, fundo escuro (combina com o site).
+.jpg, .png e .webp funcionam — só respeite a extensão no campo "img".
+Evite arquivos acima de ~200 KB: deixam a página lenta no celular.
