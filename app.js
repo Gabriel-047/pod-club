@@ -651,9 +651,18 @@ function bindTilt(){
 
 let cart = [];
 try { cart = JSON.parse(localStorage.getItem('podclub_cart') || '[]'); } catch(e){ cart = []; }
-cart = cart.filter(i => skuValido(i.id));
+// o carrinho vem do localStorage, ou seja, do lado do cliente: sanear sempre
+cart = cart
+  .filter(i => i && skuValido(i.id))
+  .map(i => {
+    const { sab } = skuParts(i.id);
+    const q = Math.floor(Number(i.qtd));
+    return { id: i.id, qtd: Math.min(Math.max(Number.isFinite(q) ? q : 0, 0), sab.estoque) };
+  })
+  .filter(i => i.qtd > 0);
 
 const saveCart = () => { try { localStorage.setItem('podclub_cart', JSON.stringify(cart)); } catch(e){} };
+saveCart();   // regrava ja saneado
 
 const cartCount = () => cart.reduce((s, i) => s + i.qtd, 0);
 const cartSubtotal = () => cart.reduce((s, i) => {
